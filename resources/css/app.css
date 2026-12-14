@@ -6,4 +6,13 @@
 @theme {
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-canvas:      #0b1322;
+    --color-sidebar:     #111c30;
+    --color-card:        #152035;
+    --color-card-border: #1e2f47;
+    --color-input-bg:    #0f1c2e;
+    --color-input-border:#1e3050;
+    --color-muted:       #8da4c0;
+    --color-label:       #c8d8ea;
 }
