@@ -7,21 +7,26 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Appointment extends Model
 {
-    protected $fillable = [
-        'doctor_id',
-        'patient_id',
-        'appointment_date',
-        'status',
-        'notes',
-    ];
+   protected $fillable = [
 
-    public function doctor(): BelongsTo
-    {
-        return $this->belongsTo(Doctor::class);
-    }
+    'doctor_id',
+    'patient_id',
+    'appointment_date',
+    'status',
+    'notes',
 
-    public function patient(): BelongsTo
-    {
-        return $this->belongsTo(Patient::class);
-    }
+   ];
+
+   public function doctor(): BelongsTo{
+
+    return $this->belongsTo(Doctor::class);
+
+   }
+
+   public function patient(): BelongsTo{
+
+    return $this->belongsTo(Patient::class);
+
+   }
+   
 }

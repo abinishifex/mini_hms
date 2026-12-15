@@ -12,4 +12,5 @@ Route::resource('doctors', DoctorController::class)->except(['show']);
 
 Route::resource('patients', PatientController::class)->except(['show']);
 
-Route::resource('appointments', AppointmentController::class)->except(['show']);
+Route::resource('appointments', PatientController::class)->except(['show']);
+
