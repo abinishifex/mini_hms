@@ -6,13 +6,13 @@ use App\Models\Appointment;
 use App\Models\Doctor;
 use App\Models\Patient;
 use Illuminate\Http\RedirectResponse;
-use Illuminate\Http\Request;.
+use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\View\View;
 
 class AppointmentController extends Controller
 {
-    //.............. Index ..............
+    //.............. Index ...........
 
     public function index(): View
     {
@@ -22,7 +22,6 @@ class AppointmentController extends Controller
 
         return view($viewName, compact('appointments'));
     }
-
     //.............. Create ..............
 
     public function create(): View
