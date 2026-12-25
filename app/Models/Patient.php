@@ -19,4 +19,9 @@ class Patient extends Model
     {
         return $this->hasMany(Appointment::class);
     }
+
+    public function cardStories(): HasMany
+    {
+        return $this->hasMany(CardStory::class);
+    }
 }
